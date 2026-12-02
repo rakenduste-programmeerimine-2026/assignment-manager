@@ -1,6 +1,6 @@
 import { AssignmentForm } from "@/components/assignment-form";
 import { AssignmentList } from "@/components/assignment-list";
-import { getAssignments } from "@/lib/assignments";
+import { getAssignments } from "@/lib/queries";
 
 export default async function Home() {
   const assignments = await getAssignments();

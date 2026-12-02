@@ -2,7 +2,7 @@
 
 import { useOptimistic, useState, useTransition } from "react";
 
-import { deleteAssignment, toggleDone } from "@/lib/assignments";
+import { deleteAssignment, toggleAssignmentDone } from "@/app/actions/assignments";
 import { GROUPS, groupOf } from "@/lib/date";
 import type { Assignment } from "@/lib/types";
 
@@ -28,7 +28,7 @@ export function AssignmentList({ assignments }: { assignments: Assignment[] }) {
     setError(null);
     startTransition(async () => {
       addChange({ type: "toggle", id: assignment.id, isDone: !assignment.is_done });
-      const result = await toggleDone(assignment.id, !assignment.is_done);
+      const result = await toggleAssignmentDone(assignment.id, !assignment.is_done);
       if (!result.ok) setError(result.error);
     });
   }

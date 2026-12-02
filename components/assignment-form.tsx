@@ -5,7 +5,7 @@ import { useRef, useState, useTransition, type FormEvent } from "react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { createAssignment } from "@/lib/assignments";
+import { createAssignment } from "@/app/actions/assignments";
 
 export function AssignmentForm() {
   const [error, setError] = useState<string | null>(null);

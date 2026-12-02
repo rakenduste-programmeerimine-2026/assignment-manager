@@ -4,7 +4,7 @@ import { signOut } from "@/app/login/actions";
 export function SignOutButton({ className = "" }: { className?: string }) {
   return (
     <form action={signOut}>
-      <button type="submit" className={`text-sm underline underline-offset-4 ${className}`}>
+      <button type="submit" className={`whitespace-nowrap text-sm text-muted underline underline-offset-4 hover:text-text ${className}`}>
         Logi välja
       </button>
     </form>
