@@ -1,6 +1,7 @@
-import type { InputHTMLAttributes } from "react";
+import type { ComponentProps } from "react";
 
-type InputProps = InputHTMLAttributes<HTMLInputElement> & {
+// ComponentProps<"input"> sisaldab ka `ref`-i (React 19), et välja saaks fokuseerida.
+type InputProps = ComponentProps<"input"> & {
   label: string;
 };
 
