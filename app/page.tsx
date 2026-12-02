@@ -1,3 +1,4 @@
+import { AssignmentForm } from "@/components/assignment-form";
 import { AssignmentList } from "@/components/assignment-list";
 import { getAssignments } from "@/lib/assignments";
 
@@ -11,6 +12,7 @@ export default async function Home() {
         <p className="mt-1 text-muted">Siin on näha, mis on järgmisena vaja valmis saada.</p>
       </div>
 
+      <AssignmentForm />
       <AssignmentList assignments={assignments} />
     </div>
   );
